@@ -4,6 +4,7 @@ Using this tool,
 
 Input format
 1. this tool accepts input in a json format
+
 `{
   "applications": [
     "my-partner-moto"
