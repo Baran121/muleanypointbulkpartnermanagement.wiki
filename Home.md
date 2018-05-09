@@ -4,7 +4,7 @@ Using this tool,
 
 Input format
 1. this tool accepts input in a json format
-{
+`{
   "applications": [
     "my-partner-moto"
   ],
@@ -12,7 +12,7 @@ Input format
     "my-apps-api"
   ],
   "environment": "QA"
-}
+}`
 
 How to run this tool
 1. Download node js and install in your windows machine 
