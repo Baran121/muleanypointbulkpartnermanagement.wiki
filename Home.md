@@ -3,7 +3,8 @@ Using this tool,
 2. and give access to the APIs you want.
 
 Input format
-1. this tool accepts input in a json format
+1. This tool expectes Any point username and password
+2. json format
 
 `{
   "applications": [
